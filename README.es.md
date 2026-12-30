@@ -1,3 +1,8 @@
+![Vegetariano](https://raw.githubusercontent.com/DinimixisDEMZ/ai-food-badges/main/badges/vegetariano.svg)
+
+**AIxHuman Mixed** · decisión: humana · implementación: asistida
+Herramientas: DeepSeek V4 Flash · servido por un humano.
+
 # 📦 Repositorio Personalizado para Noctalia en Solus
 ###### [Ver en Idioma inglés](https://github.com/DinimixisDEMZ/Noctalia-For-Solus)
 ### Colección de paquetes para uso experimental y personal
