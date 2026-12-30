@@ -1,4 +1,4 @@
-![Integral](https://raw.githubusercontent.com/DinimixisDEMZ/ai-food-badges/main/badges/en/integral.svg)
+[![Integral](https://raw.githubusercontent.com/DinimixisDEMZ/ai-food-badges/main/badges/en/integral.svg)](https://github.com/DinimixisDEMZ/ai-food-badges)
 
 **AIxHuman Mixed** · decision: human · implementation: assisted
 Tools: DeepSeek V4 Flash · served by a human.
